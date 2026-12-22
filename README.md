@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/reviso-hero.svg" alt="Reviso. Word-level revisions, kept local. A v1.0 to v1.1 comparison with changed text and revision history." width="100%" />
+</p>
+
 # Reviso
 
 Reviso is a local-first workspace for reviewing text revisions. It combines word-level changes, animated emphasis, revision history, and direct editing in one small browser app.
