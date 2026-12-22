@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="388" viewBox="0 0 1200 388" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Reviso — word-level text revision</title>
-  <desc id="hero-desc">A warm, minimal revision comparison. Reviso moves from v1.0 to v1.1, striking removed wording and revealing additions with the app's staggered highlight motion.</desc>
-  <metadata id="reviso-motion-provenance">PHASOR compilation of Reviso's revise-highlight motion: 2 px rise to baseline, color settles at 18 percent, 1500 ms ease-out, 70 ms phrase stagger; source src/styles.css, src/components/DiffText.tsx and src/lib/storage.ts.</metadata>
+  <desc id="hero-desc">A warm, minimal revision comparison. Reviso moves from v1.0 to v1.1, striking removed wording and replaying staggered additions every three seconds.</desc>
+  <metadata id="reviso-motion-provenance">PHASOR compilation of Reviso's revise-highlight motion: 2 px rise to baseline, color settles at 18 percent, 1500 ms ease-out, 70 ms phrase stagger, repeated every 3000 ms; source src/styles.css, src/components/DiffText.tsx and src/lib/storage.ts.</metadata>
   <defs>
     <filter id="paper-shadow" x="-10%" y="-10%" width="125%" height="135%">
       <feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/>
@@ -56,10 +56,10 @@
       <g id="region-glow" opacity="1">
         <rect x="855" y="155" width="248" height="15" rx="2.5" fill="#d3e1ff"/>
         <rect x="855" y="173" width="185" height="15" rx="2.5" fill="#d3e1ff"/>
-      <animate attributeName="opacity" attributeType="XML" begin="0s" dur="1.5s" repeatCount="1" fill="freeze" calcMode="spline" values="1;0.31;0" keyTimes="0;0.18;1" keySplines="0 0 0.58 1;0 0 0.58 1"/></g>
+      <animate attributeName="opacity" attributeType="XML" begin="0s" dur="3s" repeatCount="indefinite" fill="freeze" calcMode="spline" values="1;0.31;0;0" keyTimes="0;0.09;0.5;1" keySplines="0 0 0.58 1;0 0 0.58 1;0 0 1 1"/></g>
       <text x="857" y="166" font-size="9.2" fill="#18449f">the region selected in the</text>
       <text x="857" y="184" font-size="9.2" fill="#18449f">applicable order form</text>
-    <animateTransform attributeName="transform" attributeType="XML" begin="0s" dur="1.5s" repeatCount="1" fill="freeze" calcMode="spline" values="0 2;0 0" keyTimes="0;1" keySplines="0 0 0.58 1" type="translate"/></g>
+    <animateTransform attributeName="transform" attributeType="XML" begin="0s" dur="3s" repeatCount="indefinite" fill="freeze" calcMode="spline" values="0 2;0 0;0 0" keyTimes="0;0.5;1" keySplines="0 0 0.58 1;0 0 1 1" type="translate"/></g>
 
     <text x="857" y="205" font-size="9.2" fill="#3b3d36">and may be accessed by authorized</text>
     <text x="857" y="223" font-size="9.2" fill="#3b3d36">personnel for support, security,</text>
@@ -68,9 +68,9 @@
 
     <g id="quarterly-phrase" transform="translate(0 0)">
       <rect x="855" y="269" width="49" height="15" rx="2.5" fill="#e8f0ff"/>
-      <rect id="quarterly-glow" x="855" y="269" width="49" height="15" rx="2.5" fill="#d3e1ff" opacity="1"><animate attributeName="opacity" attributeType="XML" begin="0.07s" dur="1.5s" repeatCount="1" fill="freeze" calcMode="spline" values="1;0.31;0" keyTimes="0;0.18;1" keySplines="0 0 0.58 1;0 0 0.58 1"/></rect>
+      <rect id="quarterly-glow" x="855" y="269" width="49" height="15" rx="2.5" fill="#d3e1ff" opacity="1"><animate attributeName="opacity" attributeType="XML" begin="0.07s" dur="3s" repeatCount="indefinite" fill="freeze" calcMode="spline" values="1;0.31;0;0" keyTimes="0;0.09;0.5;1" keySplines="0 0 0.58 1;0 0 0.58 1;0 0 1 1"/></rect>
       <text x="857" y="280" font-size="9.2" fill="#18449f">quarterly</text>
-    <animateTransform attributeName="transform" attributeType="XML" begin="0.07s" dur="1.5s" repeatCount="1" fill="freeze" calcMode="spline" values="0 2;0 0" keyTimes="0;1" keySplines="0 0 0.58 1" type="translate"/></g>
+    <animateTransform attributeName="transform" attributeType="XML" begin="0.07s" dur="3s" repeatCount="indefinite" fill="freeze" calcMode="spline" values="0 2;0 0;0 0" keyTimes="0;0.5;1" keySplines="0 0 0.58 1;0 0 1 1" type="translate"/></g>
     <text x="907" y="280" font-size="9.2" fill="#3b3d36">under our internal controls.</text>
   </g>
 

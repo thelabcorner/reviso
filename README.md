@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/reviso-hero.svg" alt="Reviso. Word-level revisions, kept local. A v1.0 to v1.1 comparison with changed text and revision history." width="100%" />
+  <img src="assets/reviso-hero.svg" alt="Reviso. Word-level revisions, kept local. A repeating v1.0 to v1.1 diff animation with revision history." width="100%" />
 </p>
 
 # Reviso
